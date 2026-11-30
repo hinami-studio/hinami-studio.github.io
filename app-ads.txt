@@ -1,0 +1,3 @@
+# Vendeurs autorisés des pubs des applis du studio (AdMob le vérifie à la racine du site de l'éditeur).
+# À FAIRE : remplacer pub-0000000000000000 par ton identifiant d'éditeur AdMob (AdMob → Applis → app-ads.txt).
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
